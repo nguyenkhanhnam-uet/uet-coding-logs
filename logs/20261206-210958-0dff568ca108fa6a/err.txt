@@ -1,0 +1,70 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4s9iwv7j\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2gdncx7h\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lu7425oy\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2u726y_5\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p9mc3t5a\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kj4mm1py\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p2lnc6_a\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zherq5wv\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ndai1rqa\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-83kr2mxg\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #11 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hx16qr3c\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #12 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9w3gh058\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #13 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mv3rnv4r\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #14 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t24efygm\main.py", line 4
+    a, b = input().split()
+    ^
+IndentationError: expected an indented block after function definition on line 1
