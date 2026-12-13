@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_3y5t0mj\main.py", line 6
+    tongtichluy.append(i)
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-75_ohw16\main.py", line 6
+    tongtichluy.append(i)
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0kfga5nn\main.py", line 6
+    tongtichluy.append(i)
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xeq82w32\main.py", line 6
+    tongtichluy.append(i)
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wiuax42_\main.py", line 6
+    tongtichluy.append(i)
+IndentationError: unexpected indent

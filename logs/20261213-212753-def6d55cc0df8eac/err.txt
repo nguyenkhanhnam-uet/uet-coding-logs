@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-88i506mo\main.py", line 1
+    n = map(int, input().split()))
+                                 ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gtlnkk0n\main.py", line 1
+    n = map(int, input().split()))
+                                 ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-djxvqkum\main.py", line 1
+    n = map(int, input().split()))
+                                 ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3_px72iq\main.py", line 1
+    n = map(int, input().split()))
+                                 ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3d2wvhwv\main.py", line 1
+    n = map(int, input().split()))
+                                 ^
+SyntaxError: unmatched ')'

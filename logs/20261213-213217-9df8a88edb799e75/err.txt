@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vynocunt\main.py", line 3, in <module>
+    if n > 0:
+       ^
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-unf_7qxp\main.py", line 3, in <module>
+    if n > 0:
+       ^
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4a19b0j4\main.py", line 3, in <module>
+    if n > 0:
+       ^
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-fscowusl\main.py", line 3, in <module>
+    if n > 0:
+       ^
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3uaqkxwn\main.py", line 3, in <module>
+    if n > 0:
+       ^
+NameError: name 'n' is not defined

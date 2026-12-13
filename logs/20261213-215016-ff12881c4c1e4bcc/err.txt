@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0e12b7_o\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hp_sep74\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lhg_x210\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o33dv3ps\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1469cz24\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-841e4ek5\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cgsjy75n\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pvy1hldx\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-g9fv_5zg\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ih79lx2s\main.py", line 12
+    else c == sonhieunhat and x < b:
+         ^
+SyntaxError: expected ':'

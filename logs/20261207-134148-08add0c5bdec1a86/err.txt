@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ukq297hk\main.py", line 1, in <module>
+    list = ds(map(int, input().split()))
+           ^^
+NameError: name 'ds' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8drq9m05\main.py", line 1, in <module>
+    list = ds(map(int, input().split()))
+           ^^
+NameError: name 'ds' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-znc7en5a\main.py", line 1, in <module>
+    list = ds(map(int, input().split()))
+           ^^
+NameError: name 'ds' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-b6q_n5j8\main.py", line 1, in <module>
+    list = ds(map(int, input().split()))
+           ^^
+NameError: name 'ds' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v1u_wk7u\main.py", line 1, in <module>
+    list = ds(map(int, input().split()))
+           ^^
+NameError: name 'ds' is not defined
