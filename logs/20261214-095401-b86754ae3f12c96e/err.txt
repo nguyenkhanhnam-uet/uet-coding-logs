@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3ne0r3gi\main.py", line 3, in <module>
+    nums.append(int(x))
+                    ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ze_dqcgm\main.py", line 3, in <module>
+    nums.append(int(x))
+                    ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pnl6wt2k\main.py", line 3, in <module>
+    nums.append(int(x))
+                    ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8pbwdphz\main.py", line 3, in <module>
+    nums.append(int(x))
+                    ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kp17cro3\main.py", line 3, in <module>
+    nums.append(int(x))
+                    ^
+NameError: name 'x' is not defined
